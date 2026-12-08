@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mat Haines — Sybil / ASE
 
-<!--
-**thethreethatsfour1/thethreethatsfour1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Proprietary • All Rights Reserved • Privately developed research**
 
-Here are some ideas to get you started:
+Sybil / ASE is privately developed research owned and controlled by **Mathew Cesare Haines**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Public visibility of a repository, paper, demonstration, evidence pack or technical description does **not** by itself grant a licence to reproduce, modify, distribute, implement or commercially exploit unpublished proprietary Sybil / ASE material.
+
+Unless a specific file or historical release expressly states otherwise, current proprietary Sybil / ASE source code, architecture, research, methods, technical know-how, documentation and new development are **All Rights Reserved**.
+
+Any commercial licence, technical collaboration, implementation rights or broader disclosure must be agreed separately in writing.
+
+> Historical material that was previously released under an explicit licence remains subject to the rights already validly granted under that licence. This notice governs proprietary material and future work not already covered by an earlier grant.
+
+© 2026 Mathew Cesare Haines. All Rights Reserved.
